@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "pl.fpsmax.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftMixin",
+    "OptionsMixin",
+    "ParticleMixin",
+    "EntityMixin",
+    "GuiHookMixin",
+    "BossHealthOverlayHookMixin",
+    "ToastManagerHookMixin",
+    "LevelRendererHookMixin",
+    "WeatherEffectRendererHookMixin",
+    "ClientLevelHookMixin",
+    "TextureAtlasHookMixin",
+    "GameRendererHookMixin",
+    "ItemInHandRendererHookMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

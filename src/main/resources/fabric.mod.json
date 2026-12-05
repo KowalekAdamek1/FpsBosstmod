@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "fpsmax",
+  "version": "1.0.0",
+  "name": "FPS Max",
+  "description": "Simulation distance 1 + FPS boost. Menu: klawisz O",
+  "environment": "client",
+  "mixins": [
+    "fpsmax.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
